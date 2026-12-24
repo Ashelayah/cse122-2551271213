@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f3f4f6;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.dong-ho {
+  display: flex;
+  align-items: center;
+  background-color: #000000;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.dong-ho img {
+  height: 52px;
+  width: auto;
+  display: block;
+}
+
+.chao {
+  background-color: #ffffff;
+  color: #c62828;
+  font-style: italic;
+  font-size: 22px;
+  padding: 10px 24px;
+  border-radius: 8px;
+}
