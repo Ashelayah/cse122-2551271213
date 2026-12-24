@@ -38,7 +38,7 @@ header h1 {
 .the {
   border: 1px solid #e0e6df;
   border-radius: 8px;
-  overflow: hidden; /* để ảnh cũng được bo góc */
+  overflow: hidden;
 }
 
 .the img {
@@ -61,7 +61,6 @@ header h1 {
   padding: 0 12px 12px;
 }
 
-/* Màn hình nhỏ: giảm số cột */
 @media (max-width: 800px) {
   .luoi-ky-quan { grid-template-columns: repeat(2, 1fr); }
 }
