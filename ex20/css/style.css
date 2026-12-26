@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding: 24px 12px;
+  background: #0b0f12;
+  color: #e5e7eb;
+  font-family: "Times New Roman", Times, serif;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.bo-loc,
+input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.khung-anh {
+  width: fit-content;
+  min-width: 340px;
+  max-width: 100%;
+  margin: 0 auto 20px;
+  padding: 16px;
+  background: #1c2226;
+  border-radius: 12px;
+}
+
+.khung-anh img {
+  max-width: 100%;
+  transition: filter 0.4s, transform 0.4s;
+}
+
+.khung-anh p {
+  margin-top: 10px;
+  font-size: 26px;
+  font-style: italic;
+  background: linear-gradient(90deg, #fff1a8, #d4a017, #ffe680, #b8860b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
+}
+
+.thanh-nut label {
+  padding: 7px 14px;
+  background: #1c2226;
+  border: 1px solid #374151;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#gray:checked ~ .thanh-nut label[for="gray"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
+#xray:checked ~ .thanh-nut label[for="xray"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
+#invert:checked ~ .thanh-nut label[for="invert"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
+#fliph:checked ~ .thanh-nut label[for="fliph"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
+#flipv:checked ~ .thanh-nut label[for="flipv"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
+#glow:checked ~ .thanh-nut label[for="glow"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
+#shadow:checked ~ .thanh-nut label[for="shadow"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
+#bold:checked ~ .thanh-nut label[for="bold"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
+#drop:checked ~ .thanh-nut label[for="drop"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
+#blur:checked ~ .thanh-nut label[for="blur"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
+#wave:checked ~ .thanh-nut label[for="wave"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
+#mask:checked ~ .thanh-nut label[for="mask"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
+#alpha:checked ~ .thanh-nut label[for="alpha"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
+
+#gray:focus-visible ~ .thanh-nut label[for="gray"] { outline: 2px solid #fff; }
+#xray:focus-visible ~ .thanh-nut label[for="xray"] { outline: 2px solid #fff; }
+#invert:focus-visible ~ .thanh-nut label[for="invert"] { outline: 2px solid #fff; }
+#fliph:focus-visible ~ .thanh-nut label[for="fliph"] { outline: 2px solid #fff; }
+#flipv:focus-visible ~ .thanh-nut label[for="flipv"] { outline: 2px solid #fff; }
+#glow:focus-visible ~ .thanh-nut label[for="glow"] { outline: 2px solid #fff; }
+#shadow:focus-visible ~ .thanh-nut label[for="shadow"] { outline: 2px solid #fff; }
+#bold:focus-visible ~ .thanh-nut label[for="bold"] { outline: 2px solid #fff; }
+#drop:focus-visible ~ .thanh-nut label[for="drop"] { outline: 2px solid #fff; }
+#blur:focus-visible ~ .thanh-nut label[for="blur"] { outline: 2px solid #fff; }
+#wave:focus-visible ~ .thanh-nut label[for="wave"] { outline: 2px solid #fff; }
+#mask:focus-visible ~ .thanh-nut label[for="mask"] { outline: 2px solid #fff; }
+#alpha:focus-visible ~ .thanh-nut label[for="alpha"] { outline: 2px solid #fff; }
+
+#gray:checked ~ .khung-anh img { filter: grayscale(1); }
+#xray:checked ~ .khung-anh img { filter: invert(1) grayscale(1); }
+#invert:checked ~ .khung-anh img { filter: invert(1); }
+#fliph:checked ~ .khung-anh img { transform: scaleX(-1); }
+#flipv:checked ~ .khung-anh img { transform: scaleY(-1); }
+#glow:checked ~ .khung-anh img { filter: drop-shadow(0 0 14px #ffd700); }
+#shadow:checked ~ .khung-anh img { filter: drop-shadow(6px 6px 8px rgba(0, 0, 0, 0.8)); }
+#bold:checked ~ .khung-anh img { filter: drop-shadow(8px 8px 0 #000); }
+#drop:checked ~ .khung-anh img { filter: drop-shadow(18px 18px 6px rgba(0, 0, 0, 0.7)); }
+#blur:checked ~ .khung-anh img { filter: blur(3px); }
+#wave:checked ~ .khung-anh img { filter: url(#song); transform: skewX(6deg); }
+#mask:checked ~ .khung-anh img { filter: contrast(1.8) brightness(0.85); }
+#alpha:checked ~ .khung-anh img { filter: opacity(0.4); }

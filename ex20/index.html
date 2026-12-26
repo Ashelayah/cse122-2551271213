@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hiệu ứng ảnh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg class="bo-loc" width="0" height="0" aria-hidden="true">
+    <filter id="song">
+      <feTurbulence type="turbulence" baseFrequency="0.01 0.08" numOctaves="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="14" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <main>
+    <input type="radio" name="effect" id="gray" checked>
+    <input type="radio" name="effect" id="xray">
+    <input type="radio" name="effect" id="invert">
+    <input type="radio" name="effect" id="fliph">
+    <input type="radio" name="effect" id="flipv">
+    <input type="radio" name="effect" id="glow">
+    <input type="radio" name="effect" id="shadow">
+    <input type="radio" name="effect" id="bold">
+    <input type="radio" name="effect" id="drop">
+    <input type="radio" name="effect" id="blur">
+    <input type="radio" name="effect" id="wave">
+    <input type="radio" name="effect" id="mask">
+    <input type="radio" name="effect" id="alpha">
+
+    <div class="khung-anh">
+      <img src="images/hoahong.gif" alt="Hoa hồng">
+      <p>Special For You</p>
+    </div>
+
+    <div class="thanh-nut">
+      <label for="gray">Gray</label>
+      <label for="xray">Xray</label>
+      <label for="invert">Invert</label>
+      <label for="fliph">FlipH</label>
+      <label for="flipv">FlipV</label>
+      <label for="glow">Glow</label>
+      <label for="shadow">Shadow</label>
+      <label for="bold">Bold Shadow</label>
+      <label for="drop">DropShadow</label>
+      <label for="blur">Blur</label>
+      <label for="wave">Wave</label>
+      <label for="mask">Mask</label>
+      <label for="alpha">Alpha</label>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+}
+
+.khung-4-vung {
+  display: grid;
+  grid-template-columns: 200px 1fr 160px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  min-height: 100vh;
+}
+
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 20px;
+  background: #C62828 url("../images/nen-banner.jpg") center / cover;
+  color: #fff;
+}
+
+.banner img {
+  max-height: 60px;
+}
+
+h1 {
+  font-size: 22px;
+}
+
+.menu-doc {
+  grid-area: menu;
+  background: linear-gradient(#C62828, #8E0000);
+}
+
+.menu-doc a {
+  display: block;
+  padding: 12px 14px;
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.menu-doc a:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+main {
+  grid-area: main;
+  padding: 16px 20px;
+  background: #FFFFFF;
+}
+
+h2 {
+  margin-bottom: 12px;
+  color: #C62828;
+  font-size: 20px;
+}
+
+.hop-vang {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 14px;
+  padding: 10px 30px;
+  background: #FFE082;
+  border-radius: 6px;
+}
+
+.khung-nd {
+  padding: 24px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.giua {
+  margin-top: 14px;
+  text-align: center;
+}
+
+.quang-cao {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px 10px;
+}
+
+.quang-cao img {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .khung-4-vung {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+}
